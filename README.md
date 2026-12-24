@@ -6,4 +6,4 @@ Mechanical engineer. I design machines and build digital twins of them that run 
 
 | Machine | What it shows |
 |---|---|
-| [cmm-bridge-pro](https://github.com/Abdel12livelife/cmm-bridge-pro) · [live](https://abdel12livelife.github.io/cmm-bridge-pro/) | Bridge coordinate measuring machine: touch probe checks a gearbox housing against its CAD model |
+| [cmm-bridge-pro](https://github.com/AbdelilahElghalem/cmm-bridge-pro) · [live](https://abdelilahelghalem.github.io/cmm-bridge-pro/) | Bridge coordinate measuring machine: touch probe checks a gearbox housing against its CAD model |

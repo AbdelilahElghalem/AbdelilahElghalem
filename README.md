@@ -2,7 +2,7 @@
 
 Mechanical engineer. I design machines and build digital twins of them that run in the browser.
 
-#### Machine digital twins (live in the browser)
+#### Machine digital twins 
 
 | Machine | What it shows |
 |---|---|

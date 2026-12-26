@@ -1,6 +1,6 @@
 ### Abdel-ilah El ghalem
 
-Mechanical engineer. I design machines and build digital twins of them that run in the browser.
+Mechanical engineer and master's student in Precision Mechanics and Quality Management. I design machines and build digital twins of them that run in the browser.
 
 #### Machine digital twins 
 
